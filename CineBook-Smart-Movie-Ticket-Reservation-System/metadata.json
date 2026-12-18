@@ -1,0 +1,6 @@
+{
+  "name": "Movie Magic",
+  "description": "Cloud-based movie ticket booking web application to discover films by location and genre, view live theater seat availability, book tickets, and receive email confirmations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
